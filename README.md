@@ -195,4 +195,4 @@ example `SDKROOT=/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk`, or up
 
 ## License
 
-[iCal4j License](https://raw.githubusercontent.com/ical4j/ical4j/master/LICENSE) (BSD-3-Clause).
+[iCal4j License](LICENSE) (BSD-3-Clause).
